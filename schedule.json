@@ -1,0 +1,252 @@
+[
+  {
+    "doctor_id": "doc_001", "specialty": "Терапевт", "full_name": "Иванова Елена Владимировна", "experience_years": 10,
+    "prices": { "primary_appointment": 10000, "secondary_appointment": 8000 },
+    "schedule": { "working_days": ["Monday", "Wednesday", "Friday"], "hours": "08:00-14:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_002", "specialty": "Терапевт", "full_name": "Оспанов Данияр Маратович", "experience_years": 5,
+    "prices": { "primary_appointment": 8000, "secondary_appointment": 6000 },
+    "schedule": { "working_days": ["Tuesday", "Thursday", "Saturday"], "hours": "14:00-20:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_003", "specialty": "Терапевт", "full_name": "Смирнова Анна Игоревна", "experience_years": 15,
+    "prices": { "primary_appointment": 12000, "secondary_appointment": 9000 },
+    "schedule": { "working_days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "hours": "09:00-15:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_004", "specialty": "Терапевт", "full_name": "Нургалиева Асель Бериковна", "experience_years": 22,
+    "prices": { "primary_appointment": 14000, "secondary_appointment": 10000 },
+    "schedule": { "working_days": ["Monday", "Wednesday", "Friday"], "hours": "15:00-20:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_005", "specialty": "Терапевт", "full_name": "Петров Михаил Сергеевич", "experience_years": 3,
+    "prices": { "primary_appointment": 7000, "secondary_appointment": 5000 },
+    "schedule": { "working_days": ["Tuesday", "Thursday", "Saturday"], "hours": "08:00-14:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_006", "specialty": "Терапевт", "full_name": "Ким Наталья Юрьевна", "experience_years": 12,
+    "prices": { "primary_appointment": 11000, "secondary_appointment": 8000 },
+    "schedule": { "working_days": ["Saturday", "Sunday"], "hours": "10:00-16:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_007", "specialty": "Кардиолог", "full_name": "Ахметов Аскар Алмасович", "experience_years": 18,
+    "prices": { "primary_appointment": 15000, "secondary_appointment": 10000 },
+    "schedule": { "working_days": ["Monday", "Wednesday", "Friday"], "hours": "09:00-15:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_008", "specialty": "Кардиолог", "full_name": "Исаева Мадина Руслановна", "experience_years": 7,
+    "prices": { "primary_appointment": 12000, "secondary_appointment": 9000 },
+    "schedule": { "working_days": ["Tuesday", "Thursday"], "hours": "14:00-20:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_009", "specialty": "Кардиолог", "full_name": "Соколов Дмитрий Андреевич", "experience_years": 25,
+    "prices": { "primary_appointment": 18000, "secondary_appointment": 12000 },
+    "schedule": { "working_days": ["Monday", "Tuesday", "Wednesday"], "hours": "08:00-13:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_010", "specialty": "Кардиолог", "full_name": "Байжанова Айгуль Сериковна", "experience_years": 11,
+    "prices": { "primary_appointment": 14000, "secondary_appointment": 10000 },
+    "schedule": { "working_days": ["Thursday", "Friday", "Saturday"], "hours": "09:00-14:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_011", "specialty": "Кардиолог", "full_name": "Пак Эдуард Романович", "experience_years": 14,
+    "prices": { "primary_appointment": 15000, "secondary_appointment": 11000 },
+    "schedule": { "working_days": ["Monday", "Wednesday", "Friday"], "hours": "15:00-20:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_012", "specialty": "Педиатр", "full_name": "Омаров Тимур Серикович", "experience_years": 12,
+    "prices": { "primary_appointment": 12000, "secondary_appointment": 9000 },
+    "schedule": { "working_days": ["Monday", "Tuesday", "Wednesday"], "hours": "10:00-16:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_013", "specialty": "Педиатр", "full_name": "Кузнецова Мария Николаевна", "experience_years": 8,
+    "prices": { "primary_appointment": 10000, "secondary_appointment": 8000 },
+    "schedule": { "working_days": ["Thursday", "Friday", "Saturday"], "hours": "08:00-14:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_014", "specialty": "Педиатр", "full_name": "Садыкова Дина Талгатовна", "experience_years": 20,
+    "prices": { "primary_appointment": 15000, "secondary_appointment": 11000 },
+    "schedule": { "working_days": ["Monday", "Wednesday", "Friday"], "hours": "14:00-20:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_015", "specialty": "Педиатр", "full_name": "Лебедев Антон Викторович", "experience_years": 5,
+    "prices": { "primary_appointment": 9000, "secondary_appointment": 7000 },
+    "schedule": { "working_days": ["Tuesday", "Thursday", "Sunday"], "hours": "09:00-15:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_016", "specialty": "Педиатр", "full_name": "Жусупова Алуа Армановна", "experience_years": 15,
+    "prices": { "primary_appointment": 13000, "secondary_appointment": 10000 },
+    "schedule": { "working_days": ["Saturday", "Sunday"], "hours": "09:00-18:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_017", "specialty": "Невролог", "full_name": "Попова Екатерина Олеговна", "experience_years": 14,
+    "prices": { "primary_appointment": 13000, "secondary_appointment": 9000 },
+    "schedule": { "working_days": ["Monday", "Wednesday", "Friday"], "hours": "08:00-14:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_018", "specialty": "Невролог", "full_name": "Каримов Ильяс Рустамович", "experience_years": 9,
+    "prices": { "primary_appointment": 11000, "secondary_appointment": 8000 },
+    "schedule": { "working_days": ["Tuesday", "Thursday", "Saturday"], "hours": "14:00-20:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_019", "specialty": "Невролог", "full_name": "Мусина Зарина Еркиновна", "experience_years": 21,
+    "prices": { "primary_appointment": 16000, "secondary_appointment": 12000 },
+    "schedule": { "working_days": ["Monday", "Tuesday", "Thursday"], "hours": "09:00-15:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_020", "specialty": "Невролог", "full_name": "Волков Алексей Степанович", "experience_years": 6,
+    "prices": { "primary_appointment": 10000, "secondary_appointment": 7000 },
+    "schedule": { "working_days": ["Wednesday", "Friday", "Sunday"], "hours": "10:00-16:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_021", "specialty": "Гинеколог", "full_name": "Алиева Гаухар Нурлановна", "experience_years": 16,
+    "prices": { "primary_appointment": 15000, "secondary_appointment": 11000 },
+    "schedule": { "working_days": ["Monday", "Wednesday", "Friday"], "hours": "08:00-15:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_022", "specialty": "Гинеколог", "full_name": "Королева Виктория Денисовна", "experience_years": 10,
+    "prices": { "primary_appointment": 13000, "secondary_appointment": 9000 },
+    "schedule": { "working_days": ["Tuesday", "Thursday"], "hours": "14:00-20:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_023", "specialty": "Гинеколог", "full_name": "Тлеуова Шолпан Кайратовна", "experience_years": 25,
+    "prices": { "primary_appointment": 18000, "secondary_appointment": 14000 },
+    "schedule": { "working_days": ["Monday", "Tuesday", "Wednesday"], "hours": "15:00-20:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_024", "specialty": "Гинеколог", "full_name": "Захарова Ксения Леонидовна", "experience_years": 8,
+    "prices": { "primary_appointment": 11000, "secondary_appointment": 8000 },
+    "schedule": { "working_days": ["Thursday", "Friday", "Saturday"], "hours": "09:00-15:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_025", "specialty": "Уролог", "full_name": "Сулейменов Арман Болатович", "experience_years": 12,
+    "prices": { "primary_appointment": 14000, "secondary_appointment": 10000 },
+    "schedule": { "working_days": ["Monday", "Wednesday", "Friday"], "hours": "14:00-20:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_026", "specialty": "Уролог", "full_name": "Макаров Денис Ильич", "experience_years": 19,
+    "prices": { "primary_appointment": 16000, "secondary_appointment": 12000 },
+    "schedule": { "working_days": ["Tuesday", "Thursday", "Saturday"], "hours": "08:00-14:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_027", "specialty": "Уролог", "full_name": "Рахимов Бауржан Саматович", "experience_years": 5,
+    "prices": { "primary_appointment": 10000, "secondary_appointment": 8000 },
+    "schedule": { "working_days": ["Monday", "Tuesday", "Thursday"], "hours": "09:00-15:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_028", "specialty": "ЛОР", "full_name": "Морозова Татьяна Павловна", "experience_years": 14,
+    "prices": { "primary_appointment": 12000, "secondary_appointment": 9000 },
+    "schedule": { "working_days": ["Monday", "Wednesday", "Friday"], "hours": "08:00-14:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_029", "specialty": "ЛОР", "full_name": "Идрисов Санжар Канатович", "experience_years": 9,
+    "prices": { "primary_appointment": 10000, "secondary_appointment": 7000 },
+    "schedule": { "working_days": ["Tuesday", "Thursday", "Saturday"], "hours": "14:00-20:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_030", "specialty": "ЛОР", "full_name": "Новикова Елена Сергеевна", "experience_years": 22,
+    "prices": { "primary_appointment": 15000, "secondary_appointment": 11000 },
+    "schedule": { "working_days": ["Monday", "Tuesday", "Wednesday"], "hours": "14:00-20:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_031", "specialty": "ЛОР", "full_name": "Тулегенова Айгерим Махмутовна", "experience_years": 6,
+    "prices": { "primary_appointment": 9000, "secondary_appointment": 6000 },
+    "schedule": { "working_days": ["Thursday", "Friday", "Sunday"], "hours": "09:00-15:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_032", "specialty": "Эндокринолог", "full_name": "Садвакасова Динара Муратовна", "experience_years": 11,
+    "prices": { "primary_appointment": 13000, "secondary_appointment": 10000 },
+    "schedule": { "working_days": ["Monday", "Wednesday", "Friday"], "hours": "14:00-19:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_033", "specialty": "Эндокринолог", "full_name": "Орлова Анастасия Валерьевна", "experience_years": 17,
+    "prices": { "primary_appointment": 15000, "secondary_appointment": 12000 },
+    "schedule": { "working_days": ["Tuesday", "Thursday", "Saturday"], "hours": "09:00-14:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_034", "specialty": "Эндокринолог", "full_name": "Касымов Адиль Жанатович", "experience_years": 7,
+    "prices": { "primary_appointment": 11000, "secondary_appointment": 8000 },
+    "schedule": { "working_days": ["Monday", "Tuesday", "Thursday"], "hours": "08:00-13:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_035", "specialty": "Офтальмолог", "full_name": "Григорьев Максим Андреевич", "experience_years": 13,
+    "prices": { "primary_appointment": 12000, "secondary_appointment": 9000 },
+    "schedule": { "working_days": ["Monday", "Wednesday", "Friday"], "hours": "09:00-15:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_036", "specialty": "Офтальмолог", "full_name": "Айтбаева Гульназ Сериковна", "experience_years": 8,
+    "prices": { "primary_appointment": 10000, "secondary_appointment": 7000 },
+    "schedule": { "working_days": ["Tuesday", "Thursday", "Saturday"], "hours": "14:00-20:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_037", "specialty": "Офтальмолог", "full_name": "Цой Вячеслав Борисович", "experience_years": 20,
+    "prices": { "primary_appointment": 14000, "secondary_appointment": 11000 },
+    "schedule": { "working_days": ["Monday", "Tuesday", "Wednesday"], "hours": "15:00-20:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_038", "specialty": "Гастроэнтеролог", "full_name": "Николаева Ольга Ивановна", "experience_years": 16,
+    "prices": { "primary_appointment": 14000, "secondary_appointment": 10000 },
+    "schedule": { "working_days": ["Monday", "Thursday"], "hours": "08:00-15:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_039", "specialty": "Гастроэнтеролог", "full_name": "Ермеков Руслан Бахытович", "experience_years": 10,
+    "prices": { "primary_appointment": 12000, "secondary_appointment": 9000 },
+    "schedule": { "working_days": ["Tuesday", "Friday"], "hours": "14:00-20:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_040", "specialty": "Гастроэнтеролог", "full_name": "Жумабекова Ляззат Амангельдиевна", "experience_years": 24,
+    "prices": { "primary_appointment": 17000, "secondary_appointment": 13000 },
+    "schedule": { "working_days": ["Wednesday", "Saturday"], "hours": "09:00-14:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_041", "specialty": "Дерматолог", "full_name": "Александрова Мария Витальевна", "experience_years": 12,
+    "prices": { "primary_appointment": 11000, "secondary_appointment": 8000 },
+    "schedule": { "working_days": ["Monday", "Wednesday", "Friday"], "hours": "09:00-15:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_042", "specialty": "Дерматолог", "full_name": "Хасенов Дамир Муратович", "experience_years": 6,
+    "prices": { "primary_appointment": 9000, "secondary_appointment": 6000 },
+    "schedule": { "working_days": ["Tuesday", "Thursday", "Saturday"], "hours": "14:00-20:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_043", "specialty": "Хирург", "full_name": "Степанов Игорь Владимирович", "experience_years": 18,
+    "prices": { "primary_appointment": 16000, "secondary_appointment": 12000 },
+    "schedule": { "working_days": ["Monday", "Wednesday", "Friday"], "hours": "08:00-14:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_044", "specialty": "Хирург", "full_name": "Абдрахманов Максат Ерланович", "experience_years": 9,
+    "prices": { "primary_appointment": 13000, "secondary_appointment": 10000 },
+    "schedule": { "working_days": ["Tuesday", "Thursday", "Saturday"], "hours": "14:00-20:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_045", "specialty": "Травматолог", "full_name": "Ильин Сергей Петрович", "experience_years": 20,
+    "prices": { "primary_appointment": 15000, "secondary_appointment": 11000 },
+    "schedule": { "working_days": ["Monday", "Tuesday", "Wednesday"], "hours": "09:00-15:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_046", "specialty": "Травматолог", "full_name": "Болатов Азамат Серикович", "experience_years": 7,
+    "prices": { "primary_appointment": 11000, "secondary_appointment": 8000 },
+    "schedule": { "working_days": ["Thursday", "Friday", "Saturday"], "hours": "14:00-20:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_047", "specialty": "Врач УЗИ", "full_name": "Ли Константин Юрьевич", "experience_years": 20,
+    "prices": { "ultrasound_abdomen": 14000, "ultrasound_thyroid": 8000 },
+    "schedule": { "working_days": ["Monday", "Wednesday", "Friday"], "hours": "08:00-14:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_048", "specialty": "Врач УЗИ", "full_name": "Усманова Фарида Равильевна", "experience_years": 15,
+    "prices": { "ultrasound_abdomen": 12000, "ultrasound_thyroid": 7000 },
+    "schedule": { "working_days": ["Tuesday", "Thursday", "Saturday"], "hours": "14:00-20:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_049", "specialty": "Врач УЗИ", "full_name": "Романова Екатерина Павловна", "experience_years": 8,
+    "prices": { "ultrasound_abdomen": 10000, "ultrasound_thyroid": 6000 },
+    "schedule": { "working_days": ["Monday", "Tuesday", "Wednesday"], "hours": "14:00-20:00" }, "is_active": true
+  },
+  {
+    "doctor_id": "doc_050", "specialty": "Врач УЗИ", "full_name": "Нурмагомедов Али Хасанович", "experience_years": 12,
+    "prices": { "ultrasound_abdomen": 11000, "ultrasound_thyroid": 6500 },
+    "schedule": { "working_days": ["Thursday", "Friday", "Sunday"], "hours": "09:00-15:00" }, "is_active": true
+  }
+]
